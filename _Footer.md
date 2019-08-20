@@ -1,1 +1,1 @@
-Copyright©2019 OV500 Billing & Switching Software (Chinna Technologies). All Rights Reserved 
+Copyright©2019 OV500 Billing & Switching Software (Chinna Technologies)
